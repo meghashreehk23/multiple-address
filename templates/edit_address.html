@@ -6,15 +6,17 @@
 </head>
 <body class="bg-light">
 <div class="container mt-5">
-    <div class="card mx-auto shadow" style="max-width: 500px;">
+    <div class="card mx-auto shadow" style="max-width: 600px;">
         <div class="card-body">
             <h3 class="card-title text-center mb-4">Edit Address</h3>
             <form method="POST">
                 <input name="name" class="form-control mb-3" value="{{ address[2] }}" required>
-                <input name="street" class="form-control mb-3" value="{{ address[3] }}" required>
-                <input name="city" class="form-control mb-3" value="{{ address[4] }}" required>
-                <input name="state" class="form-control mb-3" value="{{ address[5] }}" required>
-                <input name="pincode" class="form-control mb-3" value="{{ address[6] }}" required>
+                <input name="address_line1" class="form-control mb-3" value="{{ address[3] }}" required>
+                <input name="address_line2" class="form-control mb-3" value="{{ address[4] }}">
+                <input name="city" class="form-control mb-3" value="{{ address[5] }}" required>
+                <input name="state" class="form-control mb-3" value="{{ address[6] }}" required>
+                <input name="postal_code" class="form-control mb-3" value="{{ address[7] }}" required>
+                <input name="country" class="form-control mb-3" value="{{ address[8] }}" required>
                 <button type="submit" class="btn btn-success w-100">Update Address</button>
             </form>
         </div>
